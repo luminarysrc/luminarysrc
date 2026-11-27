@@ -17,7 +17,7 @@ web tooling for manufacturing, and I spend too much time ricing KDE.
 **[Plasma Island](https://github.com/luminarysrc/plasmaIsland)**<br>
 A Dynamic Island–style pill for the KDE Plasma 6 top panel: clock, weather, calendar with world clocks,
 media controls for any MPRIS player.<br>
-<sub>QML · Qt Quick · KDE Plasma 6 · MIT</sub> · [KDE Store](https://store.kde.org/p/2381160/) — 400+ downloads
+<sub>QML · Qt Quick · KDE Plasma 6 · MIT · <a href="https://store.kde.org/p/2381160/">KDE Store</a> — 400+ downloads</sub>
 
 <img src="assets/plasma-island-player.png" alt="Plasma Island showing the media player">
 
