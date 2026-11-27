@@ -62,7 +62,7 @@ Postgres on Neon with an encrypted scheduled backup and a tested point-in-time r
 ![KDE](https://img.shields.io/badge/KDE%20Plasma-1D99F3?style=flat-square&logo=kde&logoColor=white)
 
 Linux (Debian/Ubuntu, Arch, RHEL/Rocky, Fedora) · systemd · networking (TCP/IP, DNS, routing, SSH) · CI/CD ·
-backups and restore drills · shell automation
+backups · shell automation
 
 ---
 
