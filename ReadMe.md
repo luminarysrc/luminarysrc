@@ -1,7 +1,5 @@
 <img src="assets/banner.svg" width="100%" alt="luminarysrc: a Caelestia planet with an orbiting dotted ring among twinkling stars">
 
-Heading into DevOps: Linux on every machine I touch, tests in CI, machine setup and backups as scripts, not
-checklists. **Open to Linux / DevOps internships.**
 
 ---
 
