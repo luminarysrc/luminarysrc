@@ -1,3 +1,5 @@
+<img src="assets/banner.svg" width="100%" alt="luminarysrc: a Caelestia planet with an orbiting dotted ring among twinkling stars">
+
 IT & Systems / Information Management student at PJAIT, Warsaw. I build Linux desktop tools in QML/Qt and
 web tooling for manufacturing, and I spend too much time ricing KDE.
 
