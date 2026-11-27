@@ -24,6 +24,8 @@ media controls for any MPRIS player.<br>
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/luminarysrc/dotfiles"><img src="https://raw.githubusercontent.com/luminarysrc/dotfiles/main/assets/logo-256.png" width="56" align="left" alt=""></a>
+
 **[dotfiles](https://github.com/luminarysrc/dotfiles)**<br>
 Fedora KDE + Caelestia rice where everything follows the wallpaper's Material You palette: terminal,
 browser, Telegram, Teams, editors, game overlay, GRUB.<br>
