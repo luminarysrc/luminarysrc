@@ -1,5 +1,3 @@
-### Hi, I'm Victor 
-
 IT & Systems / Information Management student at PJAIT, Warsaw. I build Linux desktop tools in QML/Qt and
 web tooling for manufacturing, and I spend too much time ricing KDE.
 
