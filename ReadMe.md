@@ -1,7 +1,7 @@
 <img src="assets/banner.svg" width="100%" alt="luminarysrc: a Caelestia planet with an orbiting dotted ring among twinkling stars">
 
-IT & Systems / Information Management student at PJAIT, Warsaw. I build Linux desktop tools in QML/Qt and
-web tooling for manufacturing, and I spend too much time ricing KDE.
+I like software that looks good and gets out of the way: a widget that lives in the panel, a desktop that
+recolours itself from the wallpaper, a web tool that turns a cabinet order into a program for a CNC router.
 
 <!-- Optional: uncomment and adjust -->
 <!-- Open to Linux / DevOps / frontend internships. -->
