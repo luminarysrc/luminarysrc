@@ -40,7 +40,8 @@ browser, Telegram, Teams, editors, game overlay, GRUB.<br>
 
 **G-code tooling for cabinet shops** <sub>(private, company code)</sub><br>
 A web tool on Google Cloud Run that turns orders into ready-to-run CNC G-code, with sheet nesting and a
-safety linter. Cut the time to a finished file by ~90%.<br>
+safety linter. 
+Cut the time to a finished file by ~90%.<br>
 <sub>TypeScript · React · Web Workers · Google Cloud Run · GitHub Actions</sub>
 
 </td>
