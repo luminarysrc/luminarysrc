@@ -1,31 +1,75 @@
-# About Me:
-IT & Systems/Information Management student at PJAIT (Warsaw)
+### Hi, I'm Victor 
 
-# Projects:
-<p align="center">
-<img width="256" height="256" alt="logo-512" src="https://github.com/user-attachments/assets/c58b062e-af63-44a6-945b-492fbf8dcff7" />
-</p>
+IT & Systems / Information Management student at PJAIT, Warsaw. I build Linux desktop tools in QML/Qt and
+web tooling for manufacturing, and I spend too much time ricing KDE.
 
-Plasma Island – Dynamic Island–style pill for the KDE Plasma 6 top panel: clock, weather (Open-Meteo), calendar with world clocks, and media controls for any MPRIS player. QML / Qt Quick, MIT licensed.<br>
+<!-- Optional: uncomment and adjust -->
+<!-- Open to Linux / DevOps / frontend internships. -->
 
-<p align="center">
-<img width="256" height="256" alt="icon-256" src="https://github.com/user-attachments/assets/16487f64-840a-47b7-b328-ed4b565f5040" />
-</p>
-lim (widget for AI coding tool quotas) – a Bash collector prints JSON, a QML UI renders it. HTTPS polling with timeouts and per-provider error reporting, CI with shellcheck and unit tests on GitHub Actions.<br>
+---
 
-<p align="center">
-<img width="256" height="256" alt="logo-256" src="https://github.com/user-attachments/assets/fdab4deb-7f64-4b80-b0e3-07c8d9ca11e3" />
-</p>
+### Projects
 
-G-code tooling software at TexasCabinet - web tool on Google Cloud Run that generates ready-to-run G-code. Cuts the time to a finished file by 90%. Company code, private.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-# Skills
-Linux & shell: Debian/Ubuntu, Arch, RHEL/Rocky; Bash, awk, sed, grep; systemd, permissions and ACLs
-Networking: TCP/IP, DNS, sockets (ss), routing (ip route), SSH
-Cloud & CI/CD: Google Cloud Run, GitHub Actions, shellcheck, Git
+<a href="https://github.com/luminarysrc/plasmaIsland"><img src="https://raw.githubusercontent.com/luminarysrc/plasmaIsland/main/assets/logo-512.png" width="56" align="left" alt=""></a>
 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+**[Plasma Island](https://github.com/luminarysrc/plasmaIsland)**<br>
+A Dynamic Island–style pill for the KDE Plasma 6 top panel: clock, weather, calendar with world clocks,
+media controls for any MPRIS player.<br>
+<sub>QML · Qt Quick · KDE Plasma 6 · MIT</sub> · [KDE Store](https://store.kde.org/p/2381160/) — 400+ downloads
 
+<img src="assets/plasma-island-player.png" alt="Plasma Island showing the media player">
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/@illumilight) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/victorskrhd) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/victor-skarakhod-856ba539a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:victorskarakhodbsn@gmail.com) 
+</td>
+<td width="50%" valign="top">
+
+**[dotfiles](https://github.com/luminarysrc/dotfiles)**<br>
+Fedora KDE + Caelestia rice where everything follows the wallpaper's Material You palette: terminal,
+browser, Telegram, Teams, editors, game overlay, GRUB.<br>
+<sub>Shell · Python · QML patches · KDE</sub>
+
+<img src="https://raw.githubusercontent.com/luminarysrc/dotfiles/main/screenshots/desktop.webp" alt="Desktop screenshot">
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**G-code tooling for a cabinet shop** <sub>(private, company code)</sub><br>
+A web tool on Google Cloud Run that turns orders into ready-to-run CNC G-code, with sheet nesting and a
+safety linter. Cut the time to a finished file by ~90%.<br>
+<sub>TypeScript · React · Web Workers · Google Cloud Run · GitHub Actions</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+### Stack
+
+![QML](https://img.shields.io/badge/QML%20%2F%20Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![KDE](https://img.shields.io/badge/KDE%20Plasma-1D99F3?style=flat-square&logo=kde&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+
+Linux (Debian/Ubuntu, Arch, RHEL/Rocky, Fedora) · systemd · networking (TCP/IP, DNS, routing, SSH) · CI/CD
+
+---
+
+### Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/victor-skarakhod-856ba539a)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:victorskarakhodbsn@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/victorskrhd)
+![Discord](https://img.shields.io/badge/Discord-illumilight-5865F2?style=flat-square&logo=discord&logoColor=white)
