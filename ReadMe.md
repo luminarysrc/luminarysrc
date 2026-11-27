@@ -1,7 +1,7 @@
 <img src="assets/banner.svg" width="100%" alt="luminarysrc: a Caelestia planet with an orbiting dotted ring among twinkling stars">
 
-<!-- Optional: uncomment and adjust -->
-<!-- Open to Linux / DevOps / frontend internships. -->
+Heading into DevOps: Linux on every machine I touch, tests in CI, machine setup and backups as scripts, not
+checklists. **Open to Linux / DevOps internships.**
 
 ---
 
@@ -38,10 +38,11 @@ browser, Telegram, Teams, editors, game overlay, GRUB.<br>
 <td colspan="2" valign="top">
 
 **G-code tooling for cabinet shops** <sub>(private, company code)</sub><br>
-A web tool on Google Cloud Run that turns orders into ready-to-run CNC G-code, with sheet nesting and a
-safety linter. 
-Cut the time to a finished file by ~90%.<br>
-<sub>TypeScript · React · Web Workers · Google Cloud Run · GitHub Actions</sub>
+A web tool that turns orders into ready-to-run CNC G-code, with sheet nesting and a safety linter. Cut the
+time to a finished file by ~90%.<br>
+Ops side: GitHub Actions CI (types, lint, unit and Playwright e2e on every push), deploy on push via Vercel,
+Postgres on Neon with an encrypted scheduled backup and a tested point-in-time restore.<br>
+<sub>TypeScript · React · PostgreSQL · GitHub Actions · Vercel · Neon</sub>
 
 </td>
 </tr>
@@ -51,16 +52,19 @@ Cut the time to a finished file by ~90%.<br>
 
 ### Stack
 
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
 ![QML](https://img.shields.io/badge/QML%20%2F%20Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![KDE](https://img.shields.io/badge/KDE%20Plasma-1D99F3?style=flat-square&logo=kde&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
 
-Linux (Debian/Ubuntu, Arch, RHEL/Rocky, Fedora) · systemd · networking (TCP/IP, DNS, routing, SSH) · CI/CD
+Linux (Debian/Ubuntu, Arch, RHEL/Rocky, Fedora) · systemd · networking (TCP/IP, DNS, routing, SSH) · CI/CD ·
+backups and restore drills · shell automation
 
 ---
 
