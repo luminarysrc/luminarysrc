@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="luminarysrc: a crescent-lit planet with a glowing ring among twinkling stars">
+<img src="assets/banner.svg?v=3" width="100%" alt="luminarysrc: a crescent-lit planet with a glowing ring among twinkling stars">
 
 
 ---
