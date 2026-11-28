@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="luminarysrc: a Caelestia planet with an orbiting dotted ring among twinkling stars">
+<img src="assets/banner.svg" width="100%" alt="luminarysrc: a crescent-lit planet with a glowing ring among twinkling stars">
 
 
 ---
