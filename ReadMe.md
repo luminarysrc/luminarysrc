@@ -52,7 +52,7 @@ Postgres on Neon with an encrypted scheduled backup and a tested point-in-time r
 
 ---
 
-### Stac
+### Stackk
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
