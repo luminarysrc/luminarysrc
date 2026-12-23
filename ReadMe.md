@@ -46,9 +46,6 @@ Postgres on Neon with an encrypted scheduled backup and a tested point-in-time r
 </tr>
 </table>
 
-<p align="center">
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=luminarysrc&theme=radical&include_all_commits=true&count_private=true&layout=compact" alt="Most used languages">
-</p>
 
 ---
 
