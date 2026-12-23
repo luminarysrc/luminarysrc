@@ -5,6 +5,6 @@
 
 ### Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/victor-skarakhod-856ba539a)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:victorskarakhodbsn@gmail.com)
-![Discord](https://img.shields.io/badge/Discord-illumilight-5865F2?style=flat-square&logo=discord&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-212121?style=flat-square)](https://linkedin.com/in/victor-skarakhod-856ba539a)
+[![Email](https://img.shields.io/badge/Email-212121?style=flat-square)](mailto:victorskarakhodbsn@gmail.com)
+![Discord: illumilight](https://img.shields.io/badge/Discord-illumilight-212121?style=flat-square&labelColor=212121)
