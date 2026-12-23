@@ -1,4 +1,4 @@
-<img src="assets/banner.svg?v=4" width="100%" alt="luminarysrc, written in white squares by a trail moving across a dark dot grid">
+<img src="assets/banner-handwriting.svg" width="100%" alt="luminarysrc, handwritten in white squares on a dark dot grid">
 
 
 ---

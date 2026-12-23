@@ -1,0 +1,473 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="luminarysrc">
+<style>
+use{fill:#fafafa;opacity:0;animation:15.70s step-end infinite}
+.k6900{animation-name:k6900}@keyframes k6900{0%{opacity:1}43.95%,100%{opacity:0}}
+.k8600{animation-name:k8600}@keyframes k8600{0%{opacity:1}54.78%,100%{opacity:0}}
+.k8650{animation-name:k8650}@keyframes k8650{0%{opacity:1}55.10%,100%{opacity:0}}
+.k8700{animation-name:k8700}@keyframes k8700{0%{opacity:1}55.41%,100%{opacity:0}}
+.k8750{animation-name:k8750}@keyframes k8750{0%{opacity:1}55.73%,100%{opacity:0}}
+.k8800{animation-name:k8800}@keyframes k8800{0%{opacity:1}56.05%,100%{opacity:0}}
+.k8850{animation-name:k8850}@keyframes k8850{0%{opacity:1}56.37%,100%{opacity:0}}
+.k8900{animation-name:k8900}@keyframes k8900{0%{opacity:1}56.69%,100%{opacity:0}}
+.k8950{animation-name:k8950}@keyframes k8950{0%{opacity:1}57.01%,100%{opacity:0}}
+.k9000{animation-name:k9000}@keyframes k9000{0%{opacity:1}57.32%,100%{opacity:0}}
+.k9050{animation-name:k9050}@keyframes k9050{0%{opacity:1}57.64%,100%{opacity:0}}
+.k9100{animation-name:k9100}@keyframes k9100{0%{opacity:1}57.96%,100%{opacity:0}}
+.k9150{animation-name:k9150}@keyframes k9150{0%{opacity:1}58.28%,100%{opacity:0}}
+.k9200{animation-name:k9200}@keyframes k9200{0%{opacity:1}58.60%,100%{opacity:0}}
+.k9250{animation-name:k9250}@keyframes k9250{0%{opacity:1}58.92%,100%{opacity:0}}
+.k9300{animation-name:k9300}@keyframes k9300{0%{opacity:1}59.24%,100%{opacity:0}}
+.k9350{animation-name:k9350}@keyframes k9350{0%{opacity:1}59.55%,100%{opacity:0}}
+.k9400{animation-name:k9400}@keyframes k9400{0%{opacity:1}59.87%,100%{opacity:0}}
+.k9450{animation-name:k9450}@keyframes k9450{0%{opacity:1}60.19%,100%{opacity:0}}
+.k9500{animation-name:k9500}@keyframes k9500{0%{opacity:1}60.51%,100%{opacity:0}}
+.k9550{animation-name:k9550}@keyframes k9550{0%{opacity:1}60.83%,100%{opacity:0}}
+.k9600{animation-name:k9600}@keyframes k9600{0%{opacity:1}61.15%,100%{opacity:0}}
+.k9650{animation-name:k9650}@keyframes k9650{0%{opacity:1}61.46%,100%{opacity:0}}
+.k9700{animation-name:k9700}@keyframes k9700{0%{opacity:1}61.78%,100%{opacity:0}}
+.k9750{animation-name:k9750}@keyframes k9750{0%{opacity:1}62.10%,100%{opacity:0}}
+.k9800{animation-name:k9800}@keyframes k9800{0%{opacity:1}62.42%,100%{opacity:0}}
+.k9850{animation-name:k9850}@keyframes k9850{0%{opacity:1}62.74%,100%{opacity:0}}
+.k9900{animation-name:k9900}@keyframes k9900{0%{opacity:1}63.06%,100%{opacity:0}}
+.k9950{animation-name:k9950}@keyframes k9950{0%{opacity:1}63.38%,100%{opacity:0}}
+.k10000{animation-name:k10000}@keyframes k10000{0%{opacity:1}63.69%,100%{opacity:0}}
+.k10050{animation-name:k10050}@keyframes k10050{0%{opacity:1}64.01%,100%{opacity:0}}
+.k10100{animation-name:k10100}@keyframes k10100{0%{opacity:1}64.33%,100%{opacity:0}}
+.k10150{animation-name:k10150}@keyframes k10150{0%{opacity:1}64.65%,100%{opacity:0}}
+.k10200{animation-name:k10200}@keyframes k10200{0%{opacity:1}64.97%,100%{opacity:0}}
+.k10250{animation-name:k10250}@keyframes k10250{0%{opacity:1}65.29%,100%{opacity:0}}
+.k10300{animation-name:k10300}@keyframes k10300{0%{opacity:1}65.61%,100%{opacity:0}}
+.k10350{animation-name:k10350}@keyframes k10350{0%{opacity:1}65.92%,100%{opacity:0}}
+.k10400{animation-name:k10400}@keyframes k10400{0%{opacity:1}66.24%,100%{opacity:0}}
+.k10450{animation-name:k10450}@keyframes k10450{0%{opacity:1}66.56%,100%{opacity:0}}
+.k10500{animation-name:k10500}@keyframes k10500{0%{opacity:1}66.88%,100%{opacity:0}}
+.k10550{animation-name:k10550}@keyframes k10550{0%{opacity:1}67.20%,100%{opacity:0}}
+.k10600{animation-name:k10600}@keyframes k10600{0%{opacity:1}67.52%,100%{opacity:0}}
+.k10650{animation-name:k10650}@keyframes k10650{0%{opacity:1}67.83%,100%{opacity:0}}
+.k10700{animation-name:k10700}@keyframes k10700{0%{opacity:1}68.15%,100%{opacity:0}}
+.k10750{animation-name:k10750}@keyframes k10750{0%{opacity:1}68.47%,100%{opacity:0}}
+.k10800{animation-name:k10800}@keyframes k10800{0%{opacity:1}68.79%,100%{opacity:0}}
+.k10850{animation-name:k10850}@keyframes k10850{0%{opacity:1}69.11%,100%{opacity:0}}
+.k10900{animation-name:k10900}@keyframes k10900{0%{opacity:1}69.43%,100%{opacity:0}}
+.k10950{animation-name:k10950}@keyframes k10950{0%{opacity:1}69.75%,100%{opacity:0}}
+.k11000{animation-name:k11000}@keyframes k11000{0%{opacity:1}70.06%,100%{opacity:0}}
+.k11050{animation-name:k11050}@keyframes k11050{0%{opacity:1}70.38%,100%{opacity:0}}
+.k11100{animation-name:k11100}@keyframes k11100{0%{opacity:1}70.70%,100%{opacity:0}}
+.k11150{animation-name:k11150}@keyframes k11150{0%{opacity:1}71.02%,100%{opacity:0}}
+.k11200{animation-name:k11200}@keyframes k11200{0%{opacity:1}71.34%,100%{opacity:0}}
+.k11250{animation-name:k11250}@keyframes k11250{0%{opacity:1}71.66%,100%{opacity:0}}
+.k11300{animation-name:k11300}@keyframes k11300{0%{opacity:1}71.97%,100%{opacity:0}}
+.k11350{animation-name:k11350}@keyframes k11350{0%{opacity:1}72.29%,100%{opacity:0}}
+.k11400{animation-name:k11400}@keyframes k11400{0%{opacity:1}72.61%,100%{opacity:0}}
+.k11450{animation-name:k11450}@keyframes k11450{0%{opacity:1}72.93%,100%{opacity:0}}
+.k11500{animation-name:k11500}@keyframes k11500{0%{opacity:1}73.25%,100%{opacity:0}}
+.k11550{animation-name:k11550}@keyframes k11550{0%{opacity:1}73.57%,100%{opacity:0}}
+.k11600{animation-name:k11600}@keyframes k11600{0%{opacity:1}73.89%,100%{opacity:0}}
+.k11650{animation-name:k11650}@keyframes k11650{0%{opacity:1}74.20%,100%{opacity:0}}
+.k11700{animation-name:k11700}@keyframes k11700{0%{opacity:1}74.52%,100%{opacity:0}}
+.k11750{animation-name:k11750}@keyframes k11750{0%{opacity:1}74.84%,100%{opacity:0}}
+.k11800{animation-name:k11800}@keyframes k11800{0%{opacity:1}75.16%,100%{opacity:0}}
+.k11850{animation-name:k11850}@keyframes k11850{0%{opacity:1}75.48%,100%{opacity:0}}
+.k11900{animation-name:k11900}@keyframes k11900{0%{opacity:1}75.80%,100%{opacity:0}}
+.k11950{animation-name:k11950}@keyframes k11950{0%{opacity:1}76.11%,100%{opacity:0}}
+.k12000{animation-name:k12000}@keyframes k12000{0%{opacity:1}76.43%,100%{opacity:0}}
+.k12050{animation-name:k12050}@keyframes k12050{0%{opacity:1}76.75%,100%{opacity:0}}
+.k12100{animation-name:k12100}@keyframes k12100{0%{opacity:1}77.07%,100%{opacity:0}}
+.k12150{animation-name:k12150}@keyframes k12150{0%{opacity:1}77.39%,100%{opacity:0}}
+.k12200{animation-name:k12200}@keyframes k12200{0%{opacity:1}77.71%,100%{opacity:0}}
+.k12250{animation-name:k12250}@keyframes k12250{0%{opacity:1}78.03%,100%{opacity:0}}
+.k12300{animation-name:k12300}@keyframes k12300{0%{opacity:1}78.34%,100%{opacity:0}}
+.k12350{animation-name:k12350}@keyframes k12350{0%{opacity:1}78.66%,100%{opacity:0}}
+.k12400{animation-name:k12400}@keyframes k12400{0%{opacity:1}78.98%,100%{opacity:0}}
+.k12450{animation-name:k12450}@keyframes k12450{0%{opacity:1}79.30%,100%{opacity:0}}
+.k12500{animation-name:k12500}@keyframes k12500{0%{opacity:1}79.62%,100%{opacity:0}}
+.k12550{animation-name:k12550}@keyframes k12550{0%{opacity:1}79.94%,100%{opacity:0}}
+.k12600{animation-name:k12600}@keyframes k12600{0%{opacity:1}80.25%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){use{animation:none!important;opacity:1}}
+</style>
+<defs>
+<rect id="s" width="10.75" height="10.75" rx="1.92"/>
+<pattern id="g" width="12.8" height="12.8" patternUnits="userSpaceOnUse"><path d="M6.4 5.1v2.6M5.1 6.4h2.6" stroke="#3a3a3a"/></pattern>
+</defs>
+<rect width="100%" height="100%" rx="12" fill="#212121"/>
+<rect x="12.8" y="12.8" width="1254.4" height="294.4" fill="url(#g)"/>
+<use href="#s" class="k12500" x="39.4" y="205.8" style="animation-delay:-15.70s"/>
+<use href="#s" class="k12500" x="52.2" y="205.8" style="animation-delay:-15.69s"/>
+<use href="#s" class="k12500" x="52.2" y="193.0" style="animation-delay:-15.67s"/>
+<use href="#s" class="k12450" x="52.2" y="180.2" style="animation-delay:-15.66s"/>
+<use href="#s" class="k12450" x="65.0" y="180.2" style="animation-delay:-15.64s"/>
+<use href="#s" class="k12450" x="65.0" y="167.4" style="animation-delay:-15.63s"/>
+<use href="#s" class="k12600" x="77.8" y="167.4" style="animation-delay:-15.61s"/>
+<use href="#s" class="k12600" x="77.8" y="154.6" style="animation-delay:-15.60s"/>
+<use href="#s" class="k12550" x="77.8" y="141.8" style="animation-delay:-15.58s"/>
+<use href="#s" class="k12400" x="90.6" y="141.8" style="animation-delay:-15.57s"/>
+<use href="#s" class="k12400" x="90.6" y="129.0" style="animation-delay:-15.56s"/>
+<use href="#s" class="k12400" x="90.6" y="116.2" style="animation-delay:-15.54s"/>
+<use href="#s" class="k12400" x="90.6" y="103.4" style="animation-delay:-15.53s"/>
+<use href="#s" class="k12400" x="103.4" y="103.4" style="animation-delay:-15.51s"/>
+<use href="#s" class="k12400" x="103.4" y="90.6" style="animation-delay:-15.50s"/>
+<use href="#s" class="k12350" x="103.4" y="77.8" style="animation-delay:-15.48s"/>
+<use href="#s" class="k12350" x="103.4" y="65.0" style="animation-delay:-15.47s"/>
+<use href="#s" class="k12350" x="103.4" y="52.2" style="animation-delay:-15.46s"/>
+<use href="#s" class="k12350" x="103.4" y="39.4" style="animation-delay:-15.44s"/>
+<use href="#s" class="k12350" x="103.4" y="26.6" style="animation-delay:-15.43s"/>
+<use href="#s" class="k12350" x="90.6" y="26.6" style="animation-delay:-15.41s"/>
+<use href="#s" class="k12300" x="90.6" y="39.4" style="animation-delay:-15.40s"/>
+<use href="#s" class="k12300" x="77.8" y="39.4" style="animation-delay:-15.38s"/>
+<use href="#s" class="k12300" x="77.8" y="52.2" style="animation-delay:-15.37s"/>
+<use href="#s" class="k12300" x="77.8" y="65.0" style="animation-delay:-15.35s"/>
+<use href="#s" class="k12300" x="77.8" y="77.8" style="animation-delay:-15.34s"/>
+<use href="#s" class="k12300" x="77.8" y="90.6" style="animation-delay:-15.33s"/>
+<use href="#s" class="k12250" x="77.8" y="103.4" style="animation-delay:-15.31s"/>
+<use href="#s" class="k12250" x="77.8" y="116.2" style="animation-delay:-15.30s"/>
+<use href="#s" class="k12250" x="77.8" y="129.0" style="animation-delay:-15.28s"/>
+<use href="#s" class="k12200" x="77.8" y="180.2" style="animation-delay:-15.23s"/>
+<use href="#s" class="k12200" x="77.8" y="193.0" style="animation-delay:-15.21s"/>
+<use href="#s" class="k12200" x="77.8" y="205.8" style="animation-delay:-15.20s"/>
+<use href="#s" class="k12200" x="90.6" y="205.8" style="animation-delay:-15.18s"/>
+<use href="#s" class="k12200" x="90.6" y="218.6" style="animation-delay:-15.17s"/>
+<use href="#s" class="k12150" x="103.4" y="218.6" style="animation-delay:-15.15s"/>
+<use href="#s" class="k12150" x="116.2" y="218.6" style="animation-delay:-15.14s"/>
+<use href="#s" class="k12150" x="116.2" y="205.8" style="animation-delay:-15.12s"/>
+<use href="#s" class="k12150" x="129.0" y="205.8" style="animation-delay:-15.11s"/>
+<use href="#s" class="k12150" x="129.0" y="193.0" style="animation-delay:-15.10s"/>
+<use href="#s" class="k12150" x="141.8" y="193.0" style="animation-delay:-15.08s"/>
+<use href="#s" class="k12100" x="141.8" y="180.2" style="animation-delay:-15.07s"/>
+<use href="#s" class="k12100" x="141.8" y="167.4" style="animation-delay:-15.05s"/>
+<use href="#s" class="k12100" x="154.6" y="167.4" style="animation-delay:-15.04s"/>
+<use href="#s" class="k12100" x="154.6" y="154.6" style="animation-delay:-15.02s"/>
+<use href="#s" class="k12100" x="154.6" y="141.8" style="animation-delay:-15.01s"/>
+<use href="#s" class="k12100" x="154.6" y="129.0" style="animation-delay:-15.00s"/>
+<use href="#s" class="k12100" x="167.4" y="129.0" style="animation-delay:-14.98s"/>
+<use href="#s" class="k12050" x="167.4" y="116.2" style="animation-delay:-14.97s"/>
+<use href="#s" class="k12050" x="167.4" y="141.8" style="animation-delay:-14.94s"/>
+<use href="#s" class="k12050" x="167.4" y="154.6" style="animation-delay:-14.92s"/>
+<use href="#s" class="k12050" x="167.4" y="167.4" style="animation-delay:-14.91s"/>
+<use href="#s" class="k12000" x="167.4" y="180.2" style="animation-delay:-14.89s"/>
+<use href="#s" class="k12000" x="167.4" y="193.0" style="animation-delay:-14.88s"/>
+<use href="#s" class="k12000" x="167.4" y="205.8" style="animation-delay:-14.87s"/>
+<use href="#s" class="k12000" x="180.2" y="205.8" style="animation-delay:-14.85s"/>
+<use href="#s" class="k12000" x="180.2" y="218.6" style="animation-delay:-14.84s"/>
+<use href="#s" class="k11950" x="193.0" y="218.6" style="animation-delay:-14.82s"/>
+<use href="#s" class="k11950" x="205.8" y="218.6" style="animation-delay:-14.81s"/>
+<use href="#s" class="k11950" x="205.8" y="205.8" style="animation-delay:-14.79s"/>
+<use href="#s" class="k11950" x="218.6" y="205.8" style="animation-delay:-14.78s"/>
+<use href="#s" class="k11950" x="218.6" y="193.0" style="animation-delay:-14.77s"/>
+<use href="#s" class="k11950" x="218.6" y="180.2" style="animation-delay:-14.75s"/>
+<use href="#s" class="k12000" x="231.4" y="180.2" style="animation-delay:-14.74s"/>
+<use href="#s" class="k11950" x="231.4" y="167.4" style="animation-delay:-14.72s"/>
+<use href="#s" class="k11950" x="231.4" y="154.6" style="animation-delay:-14.71s"/>
+<use href="#s" class="k11900" x="231.4" y="141.8" style="animation-delay:-14.69s"/>
+<use href="#s" class="k11900" x="231.4" y="129.0" style="animation-delay:-14.68s"/>
+<use href="#s" class="k11900" x="231.4" y="116.2" style="animation-delay:-14.66s"/>
+<use href="#s" class="k11850" x="231.4" y="193.0" style="animation-delay:-14.58s"/>
+<use href="#s" class="k11800" x="244.2" y="193.0" style="animation-delay:-14.56s"/>
+<use href="#s" class="k11800" x="244.2" y="205.8" style="animation-delay:-14.55s"/>
+<use href="#s" class="k11800" x="244.2" y="218.6" style="animation-delay:-14.54s"/>
+<use href="#s" class="k11800" x="257.0" y="218.6" style="animation-delay:-14.52s"/>
+<use href="#s" class="k11800" x="257.0" y="205.8" style="animation-delay:-14.51s"/>
+<use href="#s" class="k11800" x="269.8" y="205.8" style="animation-delay:-14.49s"/>
+<use href="#s" class="k11750" x="269.8" y="193.0" style="animation-delay:-14.48s"/>
+<use href="#s" class="k11750" x="269.8" y="180.2" style="animation-delay:-14.46s"/>
+<use href="#s" class="k11750" x="282.6" y="180.2" style="animation-delay:-14.45s"/>
+<use href="#s" class="k11750" x="282.6" y="167.4" style="animation-delay:-14.43s"/>
+<use href="#s" class="k11750" x="282.6" y="154.6" style="animation-delay:-14.42s"/>
+<use href="#s" class="k11700" x="282.6" y="141.8" style="animation-delay:-14.41s"/>
+<use href="#s" class="k11800" x="295.4" y="141.8" style="animation-delay:-14.39s"/>
+<use href="#s" class="k11700" x="295.4" y="129.0" style="animation-delay:-14.38s"/>
+<use href="#s" class="k11700" x="295.4" y="116.2" style="animation-delay:-14.36s"/>
+<use href="#s" class="k11750" x="295.4" y="154.6" style="animation-delay:-14.32s"/>
+<use href="#s" class="k11700" x="295.4" y="167.4" style="animation-delay:-14.31s"/>
+<use href="#s" class="k11700" x="295.4" y="180.2" style="animation-delay:-14.29s"/>
+<use href="#s" class="k11650" x="295.4" y="193.0" style="animation-delay:-14.28s"/>
+<use href="#s" class="k11650" x="295.4" y="205.8" style="animation-delay:-14.26s"/>
+<use href="#s" class="k11650" x="295.4" y="218.6" style="animation-delay:-14.25s"/>
+<use href="#s" class="k11550" x="308.2" y="141.8" style="animation-delay:-14.15s"/>
+<use href="#s" class="k11550" x="308.2" y="129.0" style="animation-delay:-14.13s"/>
+<use href="#s" class="k11550" x="308.2" y="116.2" style="animation-delay:-14.12s"/>
+<use href="#s" class="k11550" x="321.0" y="116.2" style="animation-delay:-14.10s"/>
+<use href="#s" class="k11550" x="333.8" y="116.2" style="animation-delay:-14.09s"/>
+<use href="#s" class="k11500" x="333.8" y="129.0" style="animation-delay:-14.07s"/>
+<use href="#s" class="k11500" x="346.6" y="129.0" style="animation-delay:-14.06s"/>
+<use href="#s" class="k11600" x="346.6" y="141.8" style="animation-delay:-14.05s"/>
+<use href="#s" class="k11550" x="346.6" y="154.6" style="animation-delay:-14.03s"/>
+<use href="#s" class="k11550" x="346.6" y="167.4" style="animation-delay:-14.02s"/>
+<use href="#s" class="k11500" x="346.6" y="180.2" style="animation-delay:-14.00s"/>
+<use href="#s" class="k11500" x="346.6" y="193.0" style="animation-delay:-13.99s"/>
+<use href="#s" class="k11500" x="346.6" y="205.8" style="animation-delay:-13.97s"/>
+<use href="#s" class="k11450" x="346.6" y="218.6" style="animation-delay:-13.96s"/>
+<use href="#s" class="k11400" x="359.4" y="141.8" style="animation-delay:-13.86s"/>
+<use href="#s" class="k11400" x="359.4" y="129.0" style="animation-delay:-13.84s"/>
+<use href="#s" class="k11400" x="359.4" y="116.2" style="animation-delay:-13.83s"/>
+<use href="#s" class="k11350" x="372.2" y="116.2" style="animation-delay:-13.82s"/>
+<use href="#s" class="k11350" x="385.0" y="116.2" style="animation-delay:-13.80s"/>
+<use href="#s" class="k11350" x="385.0" y="129.0" style="animation-delay:-13.79s"/>
+<use href="#s" class="k11350" x="397.8" y="129.0" style="animation-delay:-13.77s"/>
+<use href="#s" class="k11350" x="397.8" y="141.8" style="animation-delay:-13.76s"/>
+<use href="#s" class="k11350" x="397.8" y="154.6" style="animation-delay:-13.74s"/>
+<use href="#s" class="k11300" x="397.8" y="167.4" style="animation-delay:-13.73s"/>
+<use href="#s" class="k11300" x="397.8" y="180.2" style="animation-delay:-13.72s"/>
+<use href="#s" class="k11300" x="397.8" y="193.0" style="animation-delay:-13.70s"/>
+<use href="#s" class="k11300" x="397.8" y="205.8" style="animation-delay:-13.69s"/>
+<use href="#s" class="k11300" x="397.8" y="218.6" style="animation-delay:-13.67s"/>
+<use href="#s" class="k11250" x="410.6" y="218.6" style="animation-delay:-13.66s"/>
+<use href="#s" class="k11250" x="410.6" y="205.8" style="animation-delay:-13.64s"/>
+<use href="#s" class="k11250" x="423.4" y="205.8" style="animation-delay:-13.63s"/>
+<use href="#s" class="k11250" x="423.4" y="193.0" style="animation-delay:-13.61s"/>
+<use href="#s" class="k11250" x="436.2" y="193.0" style="animation-delay:-13.60s"/>
+<use href="#s" class="k11250" x="436.2" y="180.2" style="animation-delay:-13.59s"/>
+<use href="#s" class="k11200" x="436.2" y="167.4" style="animation-delay:-13.57s"/>
+<use href="#s" class="k11200" x="449.0" y="167.4" style="animation-delay:-13.56s"/>
+<use href="#s" class="k11200" x="449.0" y="154.6" style="animation-delay:-13.54s"/>
+<use href="#s" class="k11200" x="449.0" y="141.8" style="animation-delay:-13.53s"/>
+<use href="#s" class="k11200" x="449.0" y="129.0" style="animation-delay:-13.51s"/>
+<use href="#s" class="k11200" x="461.8" y="129.0" style="animation-delay:-13.50s"/>
+<use href="#s" class="k11150" x="461.8" y="116.2" style="animation-delay:-13.49s"/>
+<use href="#s" class="k11150" x="461.8" y="141.8" style="animation-delay:-13.46s"/>
+<use href="#s" class="k11150" x="461.8" y="154.6" style="animation-delay:-13.44s"/>
+<use href="#s" class="k11150" x="461.8" y="167.4" style="animation-delay:-13.43s"/>
+<use href="#s" class="k11150" x="461.8" y="180.2" style="animation-delay:-13.41s"/>
+<use href="#s" class="k11100" x="461.8" y="193.0" style="animation-delay:-13.40s"/>
+<use href="#s" class="k11100" x="461.8" y="205.8" style="animation-delay:-13.38s"/>
+<use href="#s" class="k11100" x="461.8" y="218.6" style="animation-delay:-13.37s"/>
+<use href="#s" class="k11100" x="474.6" y="218.6" style="animation-delay:-13.36s"/>
+<use href="#s" class="k11100" x="487.4" y="218.6" style="animation-delay:-13.34s"/>
+<use href="#s" class="k11100" x="487.4" y="205.8" style="animation-delay:-13.33s"/>
+<use href="#s" class="k11050" x="487.4" y="193.0" style="animation-delay:-13.31s"/>
+<use href="#s" class="k11050" x="500.2" y="193.0" style="animation-delay:-13.30s"/>
+<use href="#s" class="k11050" x="500.2" y="180.2" style="animation-delay:-13.28s"/>
+<use href="#s" class="k11050" x="500.2" y="167.4" style="animation-delay:-13.27s"/>
+<use href="#s" class="k11050" x="500.2" y="154.6" style="animation-delay:-13.26s"/>
+<use href="#s" class="k11100" x="513.0" y="154.6" style="animation-delay:-13.24s"/>
+<use href="#s" class="k11050" x="513.0" y="141.8" style="animation-delay:-13.23s"/>
+<use href="#s" class="k11000" x="513.0" y="129.0" style="animation-delay:-13.21s"/>
+<use href="#s" class="k11000" x="513.0" y="116.2" style="animation-delay:-13.20s"/>
+<use href="#s" class="k11000" x="513.0" y="167.4" style="animation-delay:-13.14s"/>
+<use href="#s" class="k11000" x="513.0" y="180.2" style="animation-delay:-13.13s"/>
+<use href="#s" class="k10950" x="513.0" y="193.0" style="animation-delay:-13.11s"/>
+<use href="#s" class="k10950" x="513.0" y="205.8" style="animation-delay:-13.10s"/>
+<use href="#s" class="k10950" x="513.0" y="218.6" style="animation-delay:-13.08s"/>
+<use href="#s" class="k10900" x="525.8" y="154.6" style="animation-delay:-13.00s"/>
+<use href="#s" class="k10850" x="525.8" y="141.8" style="animation-delay:-12.98s"/>
+<use href="#s" class="k10850" x="525.8" y="129.0" style="animation-delay:-12.97s"/>
+<use href="#s" class="k10850" x="538.6" y="129.0" style="animation-delay:-12.95s"/>
+<use href="#s" class="k10850" x="538.6" y="116.2" style="animation-delay:-12.94s"/>
+<use href="#s" class="k10850" x="551.4" y="116.2" style="animation-delay:-12.92s"/>
+<use href="#s" class="k10850" x="551.4" y="129.0" style="animation-delay:-12.91s"/>
+<use href="#s" class="k10800" x="564.2" y="129.0" style="animation-delay:-12.90s"/>
+<use href="#s" class="k10800" x="564.2" y="141.8" style="animation-delay:-12.88s"/>
+<use href="#s" class="k10800" x="564.2" y="154.6" style="animation-delay:-12.87s"/>
+<use href="#s" class="k10800" x="564.2" y="167.4" style="animation-delay:-12.85s"/>
+<use href="#s" class="k10800" x="564.2" y="180.2" style="animation-delay:-12.84s"/>
+<use href="#s" class="k10750" x="564.2" y="193.0" style="animation-delay:-12.82s"/>
+<use href="#s" class="k10750" x="564.2" y="205.8" style="animation-delay:-12.81s"/>
+<use href="#s" class="k10750" x="564.2" y="218.6" style="animation-delay:-12.80s"/>
+<use href="#s" class="k10750" x="577.0" y="218.6" style="animation-delay:-12.78s"/>
+<use href="#s" class="k10750" x="589.8" y="218.6" style="animation-delay:-12.77s"/>
+<use href="#s" class="k10750" x="589.8" y="205.8" style="animation-delay:-12.75s"/>
+<use href="#s" class="k10700" x="589.8" y="193.0" style="animation-delay:-12.74s"/>
+<use href="#s" class="k10700" x="602.6" y="193.0" style="animation-delay:-12.72s"/>
+<use href="#s" class="k10700" x="602.6" y="180.2" style="animation-delay:-12.71s"/>
+<use href="#s" class="k10700" x="602.6" y="167.4" style="animation-delay:-12.69s"/>
+<use href="#s" class="k10800" x="615.4" y="167.4" style="animation-delay:-12.68s"/>
+<use href="#s" class="k10800" x="615.4" y="154.6" style="animation-delay:-12.67s"/>
+<use href="#s" class="k10650" x="628.2" y="154.6" style="animation-delay:-12.65s"/>
+<use href="#s" class="k10750" x="628.2" y="141.8" style="animation-delay:-12.64s"/>
+<use href="#s" class="k10700" x="628.2" y="129.0" style="animation-delay:-12.62s"/>
+<use href="#s" class="k10700" x="641.0" y="129.0" style="animation-delay:-12.61s"/>
+<use href="#s" class="k10700" x="641.0" y="116.2" style="animation-delay:-12.59s"/>
+<use href="#s" class="k10650" x="653.8" y="116.2" style="animation-delay:-12.58s"/>
+<use href="#s" class="k10650" x="666.6" y="116.2" style="animation-delay:-12.57s"/>
+<use href="#s" class="k10600" x="666.6" y="129.0" style="animation-delay:-12.55s"/>
+<use href="#s" class="k10750" x="679.4" y="129.0" style="animation-delay:-12.54s"/>
+<use href="#s" class="k10550" x="615.4" y="141.8" style="animation-delay:-12.42s"/>
+<use href="#s" class="k10500" x="615.4" y="180.2" style="animation-delay:-12.38s"/>
+<use href="#s" class="k10500" x="615.4" y="193.0" style="animation-delay:-12.36s"/>
+<use href="#s" class="k10500" x="615.4" y="205.8" style="animation-delay:-12.35s"/>
+<use href="#s" class="k10500" x="628.2" y="205.8" style="animation-delay:-12.33s"/>
+<use href="#s" class="k10450" x="628.2" y="218.6" style="animation-delay:-12.32s"/>
+<use href="#s" class="k10450" x="641.0" y="218.6" style="animation-delay:-12.31s"/>
+<use href="#s" class="k10450" x="653.8" y="218.6" style="animation-delay:-12.29s"/>
+<use href="#s" class="k10450" x="653.8" y="205.8" style="animation-delay:-12.28s"/>
+<use href="#s" class="k10450" x="666.6" y="205.8" style="animation-delay:-12.26s"/>
+<use href="#s" class="k10450" x="666.6" y="193.0" style="animation-delay:-12.25s"/>
+<use href="#s" class="k10500" x="679.4" y="193.0" style="animation-delay:-12.23s"/>
+<use href="#s" class="k10450" x="679.4" y="180.2" style="animation-delay:-12.22s"/>
+<use href="#s" class="k10450" x="679.4" y="167.4" style="animation-delay:-12.21s"/>
+<use href="#s" class="k10450" x="679.4" y="154.6" style="animation-delay:-12.19s"/>
+<use href="#s" class="k10400" x="679.4" y="141.8" style="animation-delay:-12.18s"/>
+<use href="#s" class="k10350" x="679.4" y="116.2" style="animation-delay:-12.15s"/>
+<use href="#s" class="k10300" x="692.2" y="193.0" style="animation-delay:-12.05s"/>
+<use href="#s" class="k10300" x="692.2" y="205.8" style="animation-delay:-12.03s"/>
+<use href="#s" class="k10300" x="692.2" y="218.6" style="animation-delay:-12.02s"/>
+<use href="#s" class="k10300" x="705.0" y="218.6" style="animation-delay:-12.00s"/>
+<use href="#s" class="k10250" x="705.0" y="205.8" style="animation-delay:-11.99s"/>
+<use href="#s" class="k10250" x="717.8" y="205.8" style="animation-delay:-11.98s"/>
+<use href="#s" class="k10250" x="717.8" y="193.0" style="animation-delay:-11.96s"/>
+<use href="#s" class="k10250" x="730.6" y="193.0" style="animation-delay:-11.95s"/>
+<use href="#s" class="k10250" x="730.6" y="180.2" style="animation-delay:-11.93s"/>
+<use href="#s" class="k10250" x="730.6" y="167.4" style="animation-delay:-11.92s"/>
+<use href="#s" class="k10200" x="730.6" y="154.6" style="animation-delay:-11.90s"/>
+<use href="#s" class="k10200" x="743.4" y="154.6" style="animation-delay:-11.89s"/>
+<use href="#s" class="k10200" x="743.4" y="141.8" style="animation-delay:-11.87s"/>
+<use href="#s" class="k10200" x="743.4" y="129.0" style="animation-delay:-11.86s"/>
+<use href="#s" class="k10200" x="743.4" y="116.2" style="animation-delay:-11.85s"/>
+<use href="#s" class="k10200" x="743.4" y="103.4" style="animation-delay:-11.83s"/>
+<use href="#s" class="k10150" x="756.2" y="116.2" style="animation-delay:-11.80s"/>
+<use href="#s" class="k10150" x="756.2" y="129.0" style="animation-delay:-11.79s"/>
+<use href="#s" class="k10150" x="769.0" y="129.0" style="animation-delay:-11.77s"/>
+<use href="#s" class="k10150" x="769.0" y="116.2" style="animation-delay:-11.76s"/>
+<use href="#s" class="k10150" x="781.8" y="116.2" style="animation-delay:-11.75s"/>
+<use href="#s" class="k10100" x="781.8" y="129.0" style="animation-delay:-11.73s"/>
+<use href="#s" class="k10100" x="781.8" y="141.8" style="animation-delay:-11.72s"/>
+<use href="#s" class="k10100" x="781.8" y="154.6" style="animation-delay:-11.70s"/>
+<use href="#s" class="k10100" x="781.8" y="167.4" style="animation-delay:-11.69s"/>
+<use href="#s" class="k10100" x="781.8" y="180.2" style="animation-delay:-11.67s"/>
+<use href="#s" class="k10100" x="781.8" y="193.0" style="animation-delay:-11.66s"/>
+<use href="#s" class="k10050" x="781.8" y="205.8" style="animation-delay:-11.64s"/>
+<use href="#s" class="k10050" x="794.6" y="205.8" style="animation-delay:-11.63s"/>
+<use href="#s" class="k10050" x="794.6" y="218.6" style="animation-delay:-11.62s"/>
+<use href="#s" class="k10050" x="807.4" y="218.6" style="animation-delay:-11.60s"/>
+<use href="#s" class="k10050" x="807.4" y="205.8" style="animation-delay:-11.59s"/>
+<use href="#s" class="k10000" x="820.2" y="205.8" style="animation-delay:-11.57s"/>
+<use href="#s" class="k10000" x="820.2" y="193.0" style="animation-delay:-11.56s"/>
+<use href="#s" class="k10000" x="820.2" y="180.2" style="animation-delay:-11.54s"/>
+<use href="#s" class="k10000" x="833.0" y="180.2" style="animation-delay:-11.53s"/>
+<use href="#s" class="k10000" x="833.0" y="167.4" style="animation-delay:-11.52s"/>
+<use href="#s" class="k10000" x="833.0" y="154.6" style="animation-delay:-11.50s"/>
+<use href="#s" class="k10000" x="845.8" y="154.6" style="animation-delay:-11.49s"/>
+<use href="#s" class="k10000" x="845.8" y="141.8" style="animation-delay:-11.47s"/>
+<use href="#s" class="k9950" x="845.8" y="129.0" style="animation-delay:-11.46s"/>
+<use href="#s" class="k9950" x="845.8" y="116.2" style="animation-delay:-11.44s"/>
+<use href="#s" class="k9900" x="845.8" y="167.4" style="animation-delay:-11.39s"/>
+<use href="#s" class="k9900" x="845.8" y="180.2" style="animation-delay:-11.37s"/>
+<use href="#s" class="k9900" x="845.8" y="193.0" style="animation-delay:-11.36s"/>
+<use href="#s" class="k9900" x="845.8" y="205.8" style="animation-delay:-11.34s"/>
+<use href="#s" class="k9900" x="858.6" y="205.8" style="animation-delay:-11.33s"/>
+<use href="#s" class="k9850" x="858.6" y="218.6" style="animation-delay:-11.31s"/>
+<use href="#s" class="k9850" x="871.4" y="218.6" style="animation-delay:-11.30s"/>
+<use href="#s" class="k9850" x="884.2" y="218.6" style="animation-delay:-11.29s"/>
+<use href="#s" class="k9850" x="884.2" y="205.8" style="animation-delay:-11.27s"/>
+<use href="#s" class="k9850" x="897.0" y="205.8" style="animation-delay:-11.26s"/>
+<use href="#s" class="k9850" x="897.0" y="193.0" style="animation-delay:-11.24s"/>
+<use href="#s" class="k9800" x="897.0" y="180.2" style="animation-delay:-11.23s"/>
+<use href="#s" class="k9800" x="897.0" y="167.4" style="animation-delay:-11.21s"/>
+<use href="#s" class="k9850" x="909.8" y="167.4" style="animation-delay:-11.20s"/>
+<use href="#s" class="k9850" x="909.8" y="154.6" style="animation-delay:-11.18s"/>
+<use href="#s" class="k9800" x="909.8" y="141.8" style="animation-delay:-11.17s"/>
+<use href="#s" class="k9800" x="909.8" y="129.0" style="animation-delay:-11.16s"/>
+<use href="#s" class="k9750" x="909.8" y="116.2" style="animation-delay:-11.14s"/>
+<use href="#s" class="k9700" x="909.8" y="180.2" style="animation-delay:-11.07s"/>
+<use href="#s" class="k9700" x="909.8" y="193.0" style="animation-delay:-11.06s"/>
+<use href="#s" class="k9700" x="909.8" y="205.8" style="animation-delay:-11.04s"/>
+<use href="#s" class="k9800" x="909.8" y="218.6" style="animation-delay:-11.03s"/>
+<use href="#s" class="k9800" x="909.8" y="231.4" style="animation-delay:-11.01s"/>
+<use href="#s" class="k9700" x="909.8" y="244.2" style="animation-delay:-11.00s"/>
+<use href="#s" class="k9650" x="909.8" y="257.0" style="animation-delay:-10.98s"/>
+<use href="#s" class="k9650" x="909.8" y="269.8" style="animation-delay:-10.97s"/>
+<use href="#s" class="k9650" x="897.0" y="269.8" style="animation-delay:-10.95s"/>
+<use href="#s" class="k9650" x="897.0" y="282.6" style="animation-delay:-10.94s"/>
+<use href="#s" class="k9650" x="884.2" y="282.6" style="animation-delay:-10.93s"/>
+<use href="#s" class="k9650" x="884.2" y="295.4" style="animation-delay:-10.91s"/>
+<use href="#s" class="k9600" x="871.4" y="295.4" style="animation-delay:-10.90s"/>
+<use href="#s" class="k9600" x="858.6" y="295.4" style="animation-delay:-10.88s"/>
+<use href="#s" class="k9600" x="858.6" y="282.6" style="animation-delay:-10.87s"/>
+<use href="#s" class="k9600" x="858.6" y="269.8" style="animation-delay:-10.85s"/>
+<use href="#s" class="k9600" x="871.4" y="269.8" style="animation-delay:-10.84s"/>
+<use href="#s" class="k9600" x="871.4" y="257.0" style="animation-delay:-10.82s"/>
+<use href="#s" class="k9550" x="884.2" y="257.0" style="animation-delay:-10.81s"/>
+<use href="#s" class="k9550" x="884.2" y="244.2" style="animation-delay:-10.80s"/>
+<use href="#s" class="k9550" x="897.0" y="244.2" style="animation-delay:-10.78s"/>
+<use href="#s" class="k9550" x="897.0" y="231.4" style="animation-delay:-10.77s"/>
+<use href="#s" class="k9500" x="922.6" y="218.6" style="animation-delay:-10.72s"/>
+<use href="#s" class="k9500" x="922.6" y="205.8" style="animation-delay:-10.71s"/>
+<use href="#s" class="k9500" x="935.4" y="205.8" style="animation-delay:-10.70s"/>
+<use href="#s" class="k9500" x="935.4" y="193.0" style="animation-delay:-10.68s"/>
+<use href="#s" class="k9500" x="948.2" y="193.0" style="animation-delay:-10.67s"/>
+<use href="#s" class="k9450" x="948.2" y="180.2" style="animation-delay:-10.65s"/>
+<use href="#s" class="k9450" x="961.0" y="180.2" style="animation-delay:-10.64s"/>
+<use href="#s" class="k9450" x="961.0" y="167.4" style="animation-delay:-10.62s"/>
+<use href="#s" class="k9450" x="961.0" y="154.6" style="animation-delay:-10.61s"/>
+<use href="#s" class="k9450" x="973.8" y="154.6" style="animation-delay:-10.59s"/>
+<use href="#s" class="k9450" x="973.8" y="141.8" style="animation-delay:-10.58s"/>
+<use href="#s" class="k9400" x="973.8" y="129.0" style="animation-delay:-10.57s"/>
+<use href="#s" class="k9450" x="986.6" y="129.0" style="animation-delay:-10.55s"/>
+<use href="#s" class="k9400" x="986.6" y="116.2" style="animation-delay:-10.54s"/>
+<use href="#s" class="k9400" x="986.6" y="103.4" style="animation-delay:-10.52s"/>
+<use href="#s" class="k9350" x="986.6" y="141.8" style="animation-delay:-10.48s"/>
+<use href="#s" class="k9350" x="999.4" y="141.8" style="animation-delay:-10.47s"/>
+<use href="#s" class="k9350" x="999.4" y="154.6" style="animation-delay:-10.45s"/>
+<use href="#s" class="k9350" x="999.4" y="167.4" style="animation-delay:-10.44s"/>
+<use href="#s" class="k9350" x="1012.2" y="167.4" style="animation-delay:-10.42s"/>
+<use href="#s" class="k9300" x="1012.2" y="180.2" style="animation-delay:-10.41s"/>
+<use href="#s" class="k9300" x="1012.2" y="193.0" style="animation-delay:-10.39s"/>
+<use href="#s" class="k9400" x="1012.2" y="205.8" style="animation-delay:-10.38s"/>
+<use href="#s" class="k9300" x="999.4" y="205.8" style="animation-delay:-10.36s"/>
+<use href="#s" class="k9350" x="999.4" y="218.6" style="animation-delay:-10.35s"/>
+<use href="#s" class="k9350" x="986.6" y="218.6" style="animation-delay:-10.34s"/>
+<use href="#s" class="k9300" x="973.8" y="218.6" style="animation-delay:-10.32s"/>
+<use href="#s" class="k9300" x="961.0" y="218.6" style="animation-delay:-10.31s"/>
+<use href="#s" class="k9250" x="961.0" y="205.8" style="animation-delay:-10.29s"/>
+<use href="#s" class="k9250" x="948.2" y="205.8" style="animation-delay:-10.28s"/>
+<use href="#s" class="k9200" x="1012.2" y="218.6" style="animation-delay:-10.19s"/>
+<use href="#s" class="k9200" x="1025.0" y="205.8" style="animation-delay:-10.16s"/>
+<use href="#s" class="k9150" x="1037.8" y="205.8" style="animation-delay:-10.15s"/>
+<use href="#s" class="k9150" x="1037.8" y="193.0" style="animation-delay:-10.13s"/>
+<use href="#s" class="k9150" x="1037.8" y="180.2" style="animation-delay:-10.12s"/>
+<use href="#s" class="k9150" x="1050.6" y="180.2" style="animation-delay:-10.11s"/>
+<use href="#s" class="k9150" x="1050.6" y="167.4" style="animation-delay:-10.09s"/>
+<use href="#s" class="k9150" x="1050.6" y="154.6" style="animation-delay:-10.08s"/>
+<use href="#s" class="k9100" x="1050.6" y="141.8" style="animation-delay:-10.06s"/>
+<use href="#s" class="k9100" x="1050.6" y="129.0" style="animation-delay:-10.05s"/>
+<use href="#s" class="k9100" x="1050.6" y="116.2" style="animation-delay:-10.03s"/>
+<use href="#s" class="k9100" x="1050.6" y="103.4" style="animation-delay:-10.02s"/>
+<use href="#s" class="k9100" x="1063.4" y="103.4" style="animation-delay:-10.01s"/>
+<use href="#s" class="k9050" x="1063.4" y="116.2" style="animation-delay:-9.99s"/>
+<use href="#s" class="k9100" x="1076.2" y="116.2" style="animation-delay:-9.98s"/>
+<use href="#s" class="k9050" x="1076.2" y="129.0" style="animation-delay:-9.96s"/>
+<use href="#s" class="k9050" x="1089.0" y="116.2" style="animation-delay:-9.93s"/>
+<use href="#s" class="k9050" x="1101.8" y="116.2" style="animation-delay:-9.92s"/>
+<use href="#s" class="k9000" x="1101.8" y="129.0" style="animation-delay:-9.90s"/>
+<use href="#s" class="k9000" x="1101.8" y="141.8" style="animation-delay:-9.89s"/>
+<use href="#s" class="k9000" x="1101.8" y="154.6" style="animation-delay:-9.88s"/>
+<use href="#s" class="k9000" x="1089.0" y="154.6" style="animation-delay:-9.86s"/>
+<use href="#s" class="k9000" x="1089.0" y="167.4" style="animation-delay:-9.85s"/>
+<use href="#s" class="k9000" x="1089.0" y="180.2" style="animation-delay:-9.83s"/>
+<use href="#s" class="k8950" x="1101.8" y="180.2" style="animation-delay:-9.82s"/>
+<use href="#s" class="k8950" x="1101.8" y="193.0" style="animation-delay:-9.80s"/>
+<use href="#s" class="k8950" x="1101.8" y="205.8" style="animation-delay:-9.79s"/>
+<use href="#s" class="k8950" x="1101.8" y="218.6" style="animation-delay:-9.78s"/>
+<use href="#s" class="k8950" x="1114.6" y="218.6" style="animation-delay:-9.76s"/>
+<use href="#s" class="k8950" x="1127.4" y="218.6" style="animation-delay:-9.75s"/>
+<use href="#s" class="k8900" x="1127.4" y="205.8" style="animation-delay:-9.73s"/>
+<use href="#s" class="k8900" x="1127.4" y="193.0" style="animation-delay:-9.72s"/>
+<use href="#s" class="k8900" x="1140.2" y="193.0" style="animation-delay:-9.70s"/>
+<use href="#s" class="k8900" x="1140.2" y="180.2" style="animation-delay:-9.69s"/>
+<use href="#s" class="k8900" x="1140.2" y="167.4" style="animation-delay:-9.67s"/>
+<use href="#s" class="k9000" x="1153.0" y="167.4" style="animation-delay:-9.66s"/>
+<use href="#s" class="k8950" x="1153.0" y="154.6" style="animation-delay:-9.65s"/>
+<use href="#s" class="k8950" x="1153.0" y="141.8" style="animation-delay:-9.63s"/>
+<use href="#s" class="k8850" x="1165.8" y="141.8" style="animation-delay:-9.62s"/>
+<use href="#s" class="k8900" x="1165.8" y="129.0" style="animation-delay:-9.60s"/>
+<use href="#s" class="k8850" x="1178.6" y="129.0" style="animation-delay:-9.59s"/>
+<use href="#s" class="k8850" x="1178.6" y="116.2" style="animation-delay:-9.57s"/>
+<use href="#s" class="k8850" x="1191.4" y="116.2" style="animation-delay:-9.56s"/>
+<use href="#s" class="k8800" x="1204.2" y="116.2" style="animation-delay:-9.55s"/>
+<use href="#s" class="k8800" x="1204.2" y="129.0" style="animation-delay:-9.53s"/>
+<use href="#s" class="k8800" x="1191.4" y="129.0" style="animation-delay:-9.52s"/>
+<use href="#s" class="k8750" x="1165.8" y="116.2" style="animation-delay:-9.47s"/>
+<use href="#s" class="k8750" x="1153.0" y="129.0" style="animation-delay:-9.44s"/>
+<use href="#s" class="k8700" x="1153.0" y="180.2" style="animation-delay:-9.39s"/>
+<use href="#s" class="k8700" x="1153.0" y="193.0" style="animation-delay:-9.37s"/>
+<use href="#s" class="k8700" x="1153.0" y="205.8" style="animation-delay:-9.36s"/>
+<use href="#s" class="k8700" x="1165.8" y="205.8" style="animation-delay:-9.34s"/>
+<use href="#s" class="k8700" x="1165.8" y="218.6" style="animation-delay:-9.33s"/>
+<use href="#s" class="k8650" x="1178.6" y="218.6" style="animation-delay:-9.32s"/>
+<use href="#s" class="k8650" x="1191.4" y="218.6" style="animation-delay:-9.30s"/>
+<use href="#s" class="k8650" x="1204.2" y="218.6" style="animation-delay:-9.29s"/>
+<use href="#s" class="k8650" x="1204.2" y="205.8" style="animation-delay:-9.27s"/>
+<use href="#s" class="k8650" x="1217.0" y="205.8" style="animation-delay:-9.26s"/>
+<use href="#s" class="k8650" x="1217.0" y="193.0" style="animation-delay:-9.24s"/>
+<use href="#s" class="k8600" x="1229.8" y="193.0" style="animation-delay:-9.23s"/>
+<use href="#s" class="k6900" x="461.8" y="77.8" style="animation-delay:-9.21s"/>
+</svg>
